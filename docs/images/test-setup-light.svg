@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 316" width="860" height="316" role="img" aria-label="Diagram of the test board with all eight ports looped" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect x="0.5" y="0.5" width="859" height="315" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="28.0" y="38.0" font-size="17" fill="#1f2328" text-anchor="start" font-weight="600">All eight ports send and receive</text>
+<text x="28.0" y="60.0" font-size="13" fill="#59636e" text-anchor="start" font-weight="400">Every UART has TX joined to RX, so each port gets back what it sends.</text>
+<rect x="28.0" y="150.0" width="150.0" height="80.0" rx="8" fill="#f6f8fa" fill-opacity="1.0" stroke="#d1d9e0"/>
+<text x="103.0" y="187.0" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">Mac</text>
+<text x="103.0" y="204.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">tools/bench</text>
+<rect x="290.0" y="84.0" width="150.0" height="208.0" rx="8" fill="#f6f8fa" fill-opacity="1.0" stroke="#d1d9e0"/>
+<text x="365.0" y="185.0" font-size="13" fill="#1f2328" text-anchor="middle" font-weight="600">CH348 board</text>
+<text x="365.0" y="202.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">8 UARTs</text>
+<path d="M178.0,190.0L290.0,190.0" fill="none" stroke="#59636e" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M290.0,190.0L282.0,194.0L282.0,186.0z" fill="#59636e"/>
+<path d="M178.0,190.0L186.0,186.0L186.0,194.0z" fill="#59636e"/>
+<text x="234.0" y="180.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">USB</text>
+<path d="M440,99h47a5,5 0 0 1 0,10h-47" fill="none" stroke="#257de0" stroke-width="2"/>
+<text x="508.0" y="108.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600">U0</text>
+<path d="M440,123h47a5,5 0 0 1 0,10h-47" fill="none" stroke="#257de0" stroke-width="2"/>
+<text x="508.0" y="132.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600">U1</text>
+<path d="M440,147h47a5,5 0 0 1 0,10h-47" fill="none" stroke="#257de0" stroke-width="2"/>
+<text x="508.0" y="156.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600">U2</text>
+<path d="M440,171h47a5,5 0 0 1 0,10h-47" fill="none" stroke="#257de0" stroke-width="2"/>
+<text x="508.0" y="180.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600">U3</text>
+<path d="M440,195h47a5,5 0 0 1 0,10h-47" fill="none" stroke="#257de0" stroke-width="2"/>
+<text x="508.0" y="204.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600">U4</text>
+<path d="M440,219h47a5,5 0 0 1 0,10h-47" fill="none" stroke="#257de0" stroke-width="2"/>
+<text x="508.0" y="228.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600">U5</text>
+<path d="M440,243h47a5,5 0 0 1 0,10h-47" fill="none" stroke="#257de0" stroke-width="2"/>
+<text x="508.0" y="252.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600">U6</text>
+<path d="M440,267h47a5,5 0 0 1 0,10h-47" fill="none" stroke="#257de0" stroke-width="2"/>
+<text x="508.0" y="276.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600">U7</text>
+<text x="560.0" y="138.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">1 to 8 port test and long run</text>
+<text x="560.0" y="158.0" font-size="12" fill="#59636e" text-anchor="start" font-weight="400">Every byte on every port is compared.</text>
+<text x="560.0" y="212.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">Load test</text>
+<text x="560.0" y="232.0" font-size="12" fill="#59636e" text-anchor="start" font-weight="400">U0 and U1 are compared. U2 to U7</text>
+<text x="560.0" y="248.0" font-size="12" fill="#59636e" text-anchor="start" font-weight="400">send flat out to add traffic.</text>
+</svg>

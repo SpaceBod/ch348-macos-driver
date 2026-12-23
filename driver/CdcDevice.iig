@@ -1,0 +1,30 @@
+#include <DriverKit/IOService.iig>
+
+class CdcPort;
+
+class CdcDevice : public IOService {
+public:
+    bool init() override;
+    void free() override;
+    kern_return_t Start(IOService *provider) override;
+    kern_return_t Stop(IOService *provider) override;
+    kern_return_t SetPowerState(uint32_t powerFlags) override;
+
+    bool online() LOCALONLY;
+    uint8_t model() LOCALONLY;
+    uint32_t location() LOCALONLY;
+    void *usbDevice() LOCALONLY;
+    void *endpoints(uint32_t port) LOCALONLY;
+    kern_return_t request(const void *request) LOCALONLY;
+    kern_return_t restart() LOCALONLY;
+    kern_return_t reenumerate() LOCALONLY;
+    void suspend() LOCALONLY;
+    void resume() LOCALONLY;
+
+    kern_return_t openDevice(IOService *provider) LOCALONLY;
+    kern_return_t openInterfaces() LOCALONLY;
+    kern_return_t openEndpoints(void *interface) LOCALONLY;
+    kern_return_t identifyChip() LOCALONLY;
+    kern_return_t createPorts() LOCALONLY;
+    void closeDevice() LOCALONLY;
+};

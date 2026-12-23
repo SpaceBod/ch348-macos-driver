@@ -1,0 +1,50 @@
+#include <DriverKit/IOService.iig>
+#include <DriverKit/IOTimerDispatchSource.iig>
+#include <DriverKit/OSAction.iig>
+#include <USBDriverKit/IOUSBHostPipe.iig>
+
+class MuxPort;
+
+class MuxDevice : public IOService {
+public:
+    bool init() override;
+    void free() override;
+    kern_return_t Start(IOService *provider) override;
+    kern_return_t Stop(IOService *provider) override;
+    kern_return_t SetPowerState(uint32_t powerFlags) override;
+
+    virtual void ReceiveComplete(OSAction *action, IOReturn status, uint32_t actualByteCount, uint64_t completionTimestamp)
+        TYPE(IOUSBHostPipe::CompleteAsyncIO);
+    virtual void StatusComplete(OSAction *action, IOReturn status, uint32_t actualByteCount, uint64_t completionTimestamp)
+        TYPE(IOUSBHostPipe::CompleteAsyncIO);
+    virtual void TransmitComplete(OSAction *action, IOReturn status, uint32_t actualByteCount, uint64_t completionTimestamp)
+        TYPE(IOUSBHostPipe::CompleteAsyncIO);
+    virtual void TimerFired(OSAction *action, uint64_t time) TYPE(IOTimerDispatchSource::TimerOccurred);
+
+    const void *chipDescription() LOCALONLY;
+    uint32_t location() LOCALONLY;
+    bool online() LOCALONLY;
+    void copyUsbCounters(uint64_t *refusals, uint64_t *failures, uint64_t *outOfOrder) LOCALONLY;
+    kern_return_t restart() LOCALONLY;
+    kern_return_t reenumerate() LOCALONLY;
+    void suspend() LOCALONLY;
+    void resume() LOCALONLY;
+    kern_return_t restoreChip() LOCALONLY;
+    kern_return_t command(const void *command) LOCALONLY;
+    kern_return_t programLine(uint32_t port, const void *settings) LOCALONLY;
+    kern_return_t park(uint32_t port) LOCALONLY;
+    bool clockIsFast() LOCALONLY;
+    kern_return_t setHardwareFlow(uint32_t port, bool enable) LOCALONLY;
+    kern_return_t initializeClock() LOCALONLY;
+    bool sendLine(uint32_t port, const void *settings) LOCALONLY;
+    void pump() LOCALONLY;
+    void wakeBy(uint64_t deadline) LOCALONLY;
+
+    kern_return_t openTransport(IOService *provider) LOCALONLY;
+    kern_return_t openPipes() LOCALONLY;
+    kern_return_t identifyChip() LOCALONLY;
+    kern_return_t createHandlers() LOCALONLY;
+    kern_return_t createPorts() LOCALONLY;
+    void closeTransport() LOCALONLY;
+    kern_return_t startListening() LOCALONLY;
+};

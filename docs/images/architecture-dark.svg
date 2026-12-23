@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-label="Diagram of the driver for the CH348 family and for the CH344" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect x="0.5" y="0.5" width="859" height="559" rx="12" fill="#0d1117" stroke="#3d444d"/>
+<text x="28.0" y="38.0" font-size="17" fill="#f0f6fc" text-anchor="start" font-weight="600">How data moves</text>
+<text x="28.0" y="60.0" font-size="13" fill="#9198a1" text-anchor="start" font-weight="400">The driver runs in user space, as one DriverKit extension.</text>
+<rect x="330.0" y="84.0" width="200.0" height="48.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="430.0" y="105.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">Your program</text>
+<text x="430.0" y="122.0" font-size="12" fill="#9198a1" text-anchor="middle" font-weight="400">/dev/cu.usbserial-*</text>
+<rect x="330.0" y="158.0" width="200.0" height="48.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="430.0" y="179.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">macOS serial</text>
+<text x="430.0" y="196.0" font-size="12" fill="#9198a1" text-anchor="middle" font-weight="400">16 KB ring each way</text>
+<path d="M430.0,132.0L430.0,158.0" fill="none" stroke="#9198a1" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M430.0,158.0L426.0,150.0L434.0,150.0z" fill="#9198a1"/>
+<path d="M430.0,132.0L434.0,140.0L426.0,140.0z" fill="#9198a1"/>
+<rect x="28.0" y="226.0" width="374.0" height="306.0" rx="10" fill="#0d1117" fill-opacity="1.0" stroke="#3d444d"/>
+<rect x="42.0" y="508.0" width="10.0" height="10.0" rx="2" fill="#257de0" fill-opacity="1.0"/>
+<text x="58.0" y="517.0" font-size="12" fill="#9198a1" text-anchor="start" font-weight="400">CH348 and CH9344</text>
+<rect x="458.0" y="226.0" width="374.0" height="306.0" rx="10" fill="#0d1117" fill-opacity="1.0" stroke="#3d444d"/>
+<rect x="472.0" y="508.0" width="10.0" height="10.0" rx="2" fill="#00a888" fill-opacity="1.0"/>
+<text x="488.0" y="517.0" font-size="12" fill="#9198a1" text-anchor="start" font-weight="400">CH344</text>
+<path d="M330.0,182.0L215.0,182.0L215.0,240.0" fill="none" stroke="#9198a1" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M215.0,240.0L211.0,232.0L219.0,232.0z" fill="#9198a1"/>
+<path d="M330.0,182.0L322.0,186.0L322.0,178.0z" fill="#9198a1"/>
+<path d="M530.0,182.0L645.0,182.0L645.0,240.0" fill="none" stroke="#9198a1" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M645.0,240.0L641.0,232.0L649.0,232.0z" fill="#9198a1"/>
+<path d="M530.0,182.0L538.0,178.0L538.0,186.0z" fill="#9198a1"/>
+<rect x="48.0" y="240.0" width="334.0" height="50.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<rect x="48.0" y="248.0" width="3.0" height="34.0" rx="1.5" fill="#257de0" fill-opacity="1.0"/>
+<text x="215.0" y="262.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">MuxPort for each UART</text>
+<text x="215.0" y="279.0" font-size="12" fill="#9198a1" text-anchor="middle" font-weight="400">releases one packet per chip report</text>
+<rect x="48.0" y="316.0" width="334.0" height="50.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<rect x="48.0" y="324.0" width="3.0" height="34.0" rx="1.5" fill="#257de0" fill-opacity="1.0"/>
+<text x="215.0" y="338.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">MuxDevice</text>
+<text x="215.0" y="355.0" font-size="12" fill="#9198a1" text-anchor="middle" font-weight="400">adds the port number, takes ports in turn</text>
+<rect x="48.0" y="392.0" width="334.0" height="50.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<rect x="48.0" y="400.0" width="3.0" height="34.0" rx="1.5" fill="#257de0" fill-opacity="1.0"/>
+<text x="215.0" y="414.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">One shared pipe each way</text>
+<text x="215.0" y="431.0" font-size="12" fill="#9198a1" text-anchor="middle" font-weight="400">64 reads always queued</text>
+<rect x="478.0" y="240.0" width="334.0" height="126.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<rect x="478.0" y="248.0" width="3.0" height="110.0" rx="1.5" fill="#00a888" fill-opacity="1.0"/>
+<text x="645.0" y="284.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">CdcPort for each UART</text>
+<text x="645.0" y="301.0" font-size="12" fill="#9198a1" text-anchor="middle" font-weight="400">4 writes and 16 reads queued</text>
+<text x="645.0" y="317.0" font-size="12" fill="#9198a1" text-anchor="middle" font-weight="400">the chip pauses USB when it is full</text>
+<text x="645.0" y="333.0" font-size="12" fill="#9198a1" text-anchor="middle" font-weight="400">CdcDevice sends speed and flow settings</text>
+<path d="M215.0,290.0L215.0,316.0" fill="none" stroke="#9198a1" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M215.0,316.0L211.0,308.0L219.0,308.0z" fill="#9198a1"/>
+<path d="M215.0,290.0L219.0,298.0L211.0,298.0z" fill="#9198a1"/>
+<path d="M215.0,366.0L215.0,392.0" fill="none" stroke="#9198a1" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M215.0,392.0L211.0,384.0L219.0,384.0z" fill="#9198a1"/>
+<path d="M215.0,366.0L219.0,374.0L211.0,374.0z" fill="#9198a1"/>
+<path d="M516.7,366.0L516.7,392.0" fill="none" stroke="#9198a1" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M516.7,392.0L512.7,384.0L520.7,384.0z" fill="#9198a1"/>
+<path d="M516.7,366.0L520.7,374.0L512.7,374.0z" fill="#9198a1"/>
+<rect x="478.0" y="392.0" width="77.5" height="50.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<rect x="478.0" y="400.0" width="3.0" height="34.0" rx="1.5" fill="#00a888" fill-opacity="1.0"/>
+<text x="516.8" y="422.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">Pipes 0</text>
+<path d="M602.2,366.0L602.2,392.0" fill="none" stroke="#9198a1" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M602.2,392.0L598.2,384.0L606.2,384.0z" fill="#9198a1"/>
+<path d="M602.2,366.0L606.2,374.0L598.2,374.0z" fill="#9198a1"/>
+<rect x="563.5" y="392.0" width="77.5" height="50.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<rect x="563.5" y="400.0" width="3.0" height="34.0" rx="1.5" fill="#00a888" fill-opacity="1.0"/>
+<text x="602.2" y="422.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">Pipes 1</text>
+<path d="M687.7,366.0L687.7,392.0" fill="none" stroke="#9198a1" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M687.7,392.0L683.7,384.0L691.7,384.0z" fill="#9198a1"/>
+<path d="M687.7,366.0L691.7,374.0L683.7,374.0z" fill="#9198a1"/>
+<rect x="649.0" y="392.0" width="77.5" height="50.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<rect x="649.0" y="400.0" width="3.0" height="34.0" rx="1.5" fill="#00a888" fill-opacity="1.0"/>
+<text x="687.8" y="422.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">Pipes 2</text>
+<path d="M773.2,366.0L773.2,392.0" fill="none" stroke="#9198a1" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M773.2,392.0L769.2,384.0L777.2,384.0z" fill="#9198a1"/>
+<path d="M773.2,366.0L777.2,374.0L769.2,374.0z" fill="#9198a1"/>
+<rect x="734.5" y="392.0" width="77.5" height="50.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<rect x="734.5" y="400.0" width="3.0" height="34.0" rx="1.5" fill="#00a888" fill-opacity="1.0"/>
+<text x="773.2" y="422.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">Pipes 3</text>
+<line x1="67.0" y1="442.0" x2="67.0" y2="462.0" stroke="#9198a1" stroke-width="1.5"/>
+<rect x="48.0" y="462.0" width="38.0" height="28.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="67.0" y="481.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">U0</text>
+<line x1="109.3" y1="442.0" x2="109.3" y2="462.0" stroke="#9198a1" stroke-width="1.5"/>
+<rect x="90.3" y="462.0" width="38.0" height="28.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="109.3" y="481.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">U1</text>
+<line x1="151.6" y1="442.0" x2="151.6" y2="462.0" stroke="#9198a1" stroke-width="1.5"/>
+<rect x="132.6" y="462.0" width="38.0" height="28.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="151.6" y="481.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">U2</text>
+<line x1="193.9" y1="442.0" x2="193.9" y2="462.0" stroke="#9198a1" stroke-width="1.5"/>
+<rect x="174.9" y="462.0" width="38.0" height="28.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="193.9" y="481.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">U3</text>
+<line x1="236.2" y1="442.0" x2="236.2" y2="462.0" stroke="#9198a1" stroke-width="1.5"/>
+<rect x="217.2" y="462.0" width="38.0" height="28.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="236.2" y="481.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">U4</text>
+<line x1="278.5" y1="442.0" x2="278.5" y2="462.0" stroke="#9198a1" stroke-width="1.5"/>
+<rect x="259.5" y="462.0" width="38.0" height="28.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="278.5" y="481.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">U5</text>
+<line x1="320.8" y1="442.0" x2="320.8" y2="462.0" stroke="#9198a1" stroke-width="1.5"/>
+<rect x="301.8" y="462.0" width="38.0" height="28.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="320.8" y="481.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">U6</text>
+<line x1="363.1" y1="442.0" x2="363.1" y2="462.0" stroke="#9198a1" stroke-width="1.5"/>
+<rect x="344.1" y="462.0" width="38.0" height="28.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="363.1" y="481.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">U7</text>
+<line x1="516.7" y1="442.0" x2="516.7" y2="462.0" stroke="#9198a1" stroke-width="1.5"/>
+<rect x="478.0" y="462.0" width="77.5" height="28.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="516.8" y="481.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">U0</text>
+<line x1="602.2" y1="442.0" x2="602.2" y2="462.0" stroke="#9198a1" stroke-width="1.5"/>
+<rect x="563.5" y="462.0" width="77.5" height="28.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="602.2" y="481.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">U1</text>
+<line x1="687.7" y1="442.0" x2="687.7" y2="462.0" stroke="#9198a1" stroke-width="1.5"/>
+<rect x="649.0" y="462.0" width="77.5" height="28.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="687.8" y="481.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">U2</text>
+<line x1="773.2" y1="442.0" x2="773.2" y2="462.0" stroke="#9198a1" stroke-width="1.5"/>
+<rect x="734.5" y="462.0" width="77.5" height="28.0" rx="8" fill="#151b23" fill-opacity="1.0" stroke="#3d444d"/>
+<text x="773.2" y="481.0" font-size="13" fill="#f0f6fc" text-anchor="middle" font-weight="600">U3</text>
+</svg>

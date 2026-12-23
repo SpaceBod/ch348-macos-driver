@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-label="Total throughput for one to eight ports against the line rate" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect x="0.5" y="0.5" width="859" height="439" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="28.0" y="38.0" font-size="17" fill="#1f2328" text-anchor="start" font-weight="600">8 ports move 3.94 MB/s in each direction at once</text>
+<text x="28.0" y="60.0" font-size="13" fill="#59636e" text-anchor="start" font-weight="400">Every port sends and receives at 6 Mbaud. Median of 10 runs, 0 wrong bytes.</text>
+<rect x="64.0" y="82.0" width="10.0" height="10.0" rx="2" fill="#257de0" fill-opacity="1.0"/>
+<text x="80.0" y="91.0" font-size="12" fill="#59636e" text-anchor="start" font-weight="400">measured</text>
+<rect x="150.0" y="82.0" width="10.0" height="10.0" rx="2" fill="#257de0" fill-opacity="0.16"/>
+<text x="166.0" y="91.0" font-size="12" fill="#59636e" text-anchor="start" font-weight="400">line rate, with no pauses</text>
+<line x1="64.0" y1="376.0" x2="832.0" y2="376.0" stroke="#c8d1da" stroke-width="1.0"/>
+<text x="54.0" y="380.0" font-size="12" fill="#59636e" text-anchor="end" font-weight="400">0</text>
+<line x1="64.0" y1="324.0" x2="832.0" y2="324.0" stroke="#eaeef2" stroke-width="1.0"/>
+<text x="54.0" y="328.0" font-size="12" fill="#59636e" text-anchor="end" font-weight="400">1</text>
+<line x1="64.0" y1="272.0" x2="832.0" y2="272.0" stroke="#eaeef2" stroke-width="1.0"/>
+<text x="54.0" y="276.0" font-size="12" fill="#59636e" text-anchor="end" font-weight="400">2</text>
+<line x1="64.0" y1="220.0" x2="832.0" y2="220.0" stroke="#eaeef2" stroke-width="1.0"/>
+<text x="54.0" y="224.0" font-size="12" fill="#59636e" text-anchor="end" font-weight="400">3</text>
+<line x1="64.0" y1="168.0" x2="832.0" y2="168.0" stroke="#eaeef2" stroke-width="1.0"/>
+<text x="54.0" y="172.0" font-size="12" fill="#59636e" text-anchor="end" font-weight="400">4</text>
+<line x1="64.0" y1="116.0" x2="832.0" y2="116.0" stroke="#eaeef2" stroke-width="1.0"/>
+<text x="54.0" y="120.0" font-size="12" fill="#59636e" text-anchor="end" font-weight="400">5</text>
+<text x="832.0" y="91.0" font-size="12" fill="#59636e" text-anchor="end" font-weight="400">MB/s each way</text>
+<text x="112.0" y="396.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">1</text>
+<text x="208.0" y="396.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">2</text>
+<text x="304.0" y="396.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">3</text>
+<text x="400.0" y="396.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">4</text>
+<text x="496.0" y="396.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">5</text>
+<text x="592.0" y="396.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">6</text>
+<text x="688.0" y="396.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">7</text>
+<text x="784.0" y="396.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">8</text>
+<text x="448.0" y="418.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">ports running at 6 Mbaud</text>
+<g opacity="0.16">
+<path d="M84.0,376.0v-29.20q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v29.20z" fill="#257de0"/>
+</g>
+<path d="M84.0,376.0v-26.79q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v26.79z" fill="#257de0"/>
+<text x="112.0" y="366.2" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">0.55</text>
+<g opacity="0.16">
+<path d="M180.0,376.0v-60.40q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v60.40z" fill="#257de0"/>
+</g>
+<path d="M180.0,376.0v-55.08q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v55.08z" fill="#257de0"/>
+<text x="208.0" y="337.9" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">1.10</text>
+<g opacity="0.16">
+<path d="M276.0,376.0v-91.60q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v91.60z" fill="#257de0"/>
+</g>
+<path d="M276.0,376.0v-81.60q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v81.60z" fill="#257de0"/>
+<text x="304.0" y="311.4" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">1.61</text>
+<g opacity="0.16">
+<path d="M372.0,376.0v-122.80q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v122.80z" fill="#257de0"/>
+</g>
+<path d="M372.0,376.0v-107.51q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v107.51z" fill="#257de0"/>
+<text x="400.0" y="285.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">2.11</text>
+<g opacity="0.16">
+<path d="M468.0,376.0v-154.00q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v154.00z" fill="#257de0"/>
+</g>
+<path d="M468.0,376.0v-133.47q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v133.47z" fill="#257de0"/>
+<text x="496.0" y="259.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">2.61</text>
+<g opacity="0.16">
+<path d="M564.0,376.0v-185.20q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v185.20z" fill="#257de0"/>
+</g>
+<path d="M564.0,376.0v-158.33q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v158.33z" fill="#257de0"/>
+<text x="592.0" y="234.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">3.08</text>
+<g opacity="0.16">
+<path d="M660.0,376.0v-216.40q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v216.40z" fill="#257de0"/>
+</g>
+<path d="M660.0,376.0v-181.42q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v181.42z" fill="#257de0"/>
+<text x="688.0" y="211.6" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">3.53</text>
+<g opacity="0.16">
+<path d="M756.0,376.0v-247.60q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v247.60z" fill="#257de0"/>
+</g>
+<path d="M756.0,376.0v-203.05q0,-2.0 2.0,-2.0h52.00q2.0,0 2.0,2.0v203.05z" fill="#257de0"/>
+<text x="784.0" y="190.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">3.94</text>
+</svg>
