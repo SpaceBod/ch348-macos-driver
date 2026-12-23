@@ -129,3 +129,7 @@ build/bench sleep
 ## Credits
 
 I learned the protocol from WCH's [ch9344ser_linux](https://github.com/WCHSoftGroup/ch9344ser_linux) and [ch343ser_linux](https://github.com/WCHSoftGroup/ch343ser_linux) and the community [ch348](https://github.com/xdarklight/ch348) driver, and copied no code from them. [idy/ch348-macos](https://github.com/idy/ch348-macos) showed which DriverKit structure works.
+
+## Licence
+
+[MIT](LICENSE). Use it, change it, ship it.
